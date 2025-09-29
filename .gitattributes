@@ -1,0 +1,48 @@
+# Auto normalize line endings to LF (Linux style)
+* text=auto eol=lf
+
+# C# source code
+*.cs      text diff=csharp
+*.csproj  text merge=union
+*.sln     text merge=union
+
+# Config / Data files
+*.json    text
+*.xml     text
+*.yml     text
+*.yaml    text
+*.md      text
+*.txt     text
+
+# Scripts
+*.sh      text eol=lf
+*.ps1     text eol=crlf
+*.bat     text eol=crlf
+
+# Binary files (do not diff)
+*.dll     binary
+*.exe     binary
+*.pdb     binary
+*.so      binary
+*.dylib   binary
+*.nupkg   binary
+*.snupkg  binary
+
+# Images / Media
+*.png     binary
+*.jpg     binary
+*.jpeg    binary
+*.gif     binary
+*.ico     binary
+*.svg     text
+
+# Fonts
+*.ttf     binary
+*.woff    binary
+*.woff2   binary
+
+# Archives
+*.zip     binary
+*.tar     binary
+*.gz      binary
+*.7z      binary
