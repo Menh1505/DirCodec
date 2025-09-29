@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DirCodec.CLI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c1fd9f8f4cbb0ce437c34b32a65d214d1844e955")]
 [assembly: System.Reflection.AssemblyProductAttribute("DirCodec.CLI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DirCodec.CLI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
